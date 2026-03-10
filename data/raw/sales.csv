@@ -1,0 +1,210 @@
+sale_id,date,crop_name,category,variety,classification,ordered_qty,fulfilled_qty,unit
+1,2024-01-01,Okra,vegetable,smooth green,,25,25,kg
+2,2024-01-02,Gelia Castillo,ornamental,,Millennium Series,12,12,pots
+3,2024-01-04,Alugbati,vegetable,green,,6,4,kg
+4,2024-01-12,Mungbean,legume,Pag-asa 7,,34,34,kg
+5,2024-01-16,Cucumber,vegetable,bituin,,7,2,kg
+6,2024-01-16,Rambutan,fruit_tree,R5,grafted,9,4,pots
+7,2024-01-19,Bush Sitao,legume,BS7,,23,23,kg
+8,2024-01-28,Diamond star,ornamental,,Stars Series,19,17,pots
+9,2024-01-30,Corn,cereal,supersweet,,33,33,kg
+10,2024-01-31,Hot Pepper,vegetable,tingala,,8,3,kg
+11,2024-02-02,Upo,vegetable,tambuli,,18,16,kg
+12,2024-02-02,Mungbean,legume,Pag-asa 19,,49,44,kg
+13,2024-02-02,Jackfruit,fruit_tree,Sinampelo,grafted,18,13,pots
+14,2024-02-03,Pole Sitao,legume,PS2,,38,33,kg
+15,2024-02-04,Cowpea,legume,IT82D-889,,17,17,kg
+16,2024-02-07,Corn,cereal,var 11,,24,24,kg
+17,2024-02-10,Corn,cereal,supersweet,,27,25,kg
+18,2024-02-11,Sunshine Glow,ornamental,,Other Hybrids,7,7,pots
+19,2024-02-13,Durian,fruit_tree,UPLB Gold,grafted,16,16,pots
+20,2024-02-14,Nay Isa,ornamental,,Centennial Series,11,11,pots
+21,2024-02-14,Wingedbean,legume,gloria,,41,39,kg
+22,2024-02-16,Corn,cereal,supersweet,,55,50,kg
+23,2024-02-16,Alugbati,vegetable,green,,36,36,kg
+24,2024-02-16,Gelia Castillo,ornamental,,Millennium Series,23,21,pots
+25,2024-02-17,Queen Sirikit,ornamental,,Mussaenda,10,8,pots
+26,2024-02-17,Patani,legume,black eye,,37,35,kg
+27,2024-02-17,Upo,vegetable,tambuli,,24,24,kg
+28,2024-02-23,Jackfruit,fruit_tree,Mabini,grafted,3,3,pots
+29,2024-02-26,Corn,cereal,supersweet,,22,22,kg
+30,2024-03-04,Ocampo,ornamental,,Oblation Series,16,16,pots
+31,2024-03-06,Pole Sitao,legume,Generosa,,21,21,kg
+32,2024-03-11,Corn,cereal,supersweet,,68,68,kg
+33,2024-03-11,Bush Sitao,legume,BS9,,11,9,kg
+34,2024-03-18,Corn,cereal,supersweet,,38,38,kg
+35,2024-03-19,Alugbati,vegetable,green,,8,8,kg
+36,2024-03-19,Patani,legume,black eye,,26,21,kg
+37,2024-03-21,Corn,cereal,lb lagkitan,,79,79,kg
+38,2024-03-21,E. de Guzman,ornamental,,Millennium Series,10,5,pots
+39,2024-03-24,Kangkong,vegetable,taniya,,7,7,kg
+40,2024-03-24,Corn,cereal,supersweet,,39,37,kg
+41,2024-03-24,Mango,fruit_tree,Sweet Elena,grafted,11,11,pots
+42,2024-03-27,Durian,fruit_tree,UPLB Gold,grafted,12,12,pots
+43,2024-03-28,Pole Sitao,legume,Generosa,,11,11,kg
+44,2024-03-31,Cowpea,legume,IT82D-889 (Drougth Resistance),,18,18,kg
+45,2024-04-05,Tomato,vegetable,rica,,37,35,kg
+46,2024-04-10,Cowpea,legume,IT82D-889,,34,34,kg
+47,2024-04-12,Squash,vegetable,rizalina,,6,6,kg
+48,2024-04-12,Pole Sitao,legume,Generosa,,25,20,kg
+49,2024-04-12,Rambutan,fruit_tree,RR,grafted,11,9,pots
+50,2024-04-13,Pole Sitao,legume,Generosa,,29,29,kg
+51,2024-04-13,Obdulia Sison,ornamental,,Millennium Series,21,21,pots
+52,2024-04-15,Clare Baltazar,ornamental,,Millennium Series,26,21,pots
+53,2024-04-15,Alugbati,vegetable,green,,12,12,kg
+54,2024-04-16,Patani,legume,"Black Patani ""Dadiangas""",,42,37,kg
+55,2024-04-19,Hot Pepper,vegetable,tingala,,21,19,kg
+56,2024-04-29,Bush Sitao,legume,"BS2 ""sumilang""",,44,42,kg
+57,2024-04-29,Diamond star,ornamental,,Stars Series,13,8,pots
+58,2024-04-29,Upo,vegetable,tambuli,,28,23,kg
+59,2024-04-30,Ampalaya,vegetable,sta. rita,,37,35,kg
+60,2024-05-05,Corn,cereal,supersweet,,22,22,kg
+61,2024-05-11,Hot Pepper,vegetable,tingala,,36,36,kg
+62,2024-05-11,Cecilia Borromeo,ornamental,,Women in Service,14,14,pots
+63,2024-05-13,Nova star,ornamental,,Stars Series,20,15,pots
+64,2024-05-14,Sunshine Glow,ornamental,,Other Hybrids,28,23,pots
+65,2024-05-18,Bush Sitao,legume,"BS2 ""sumilang""",,10,8,kg
+66,2024-05-24,Ampalaya,vegetable,sta. rita,,27,27,kg
+67,2024-05-24,Wingedbean,legume,gloria,,34,34,kg
+68,2024-05-24,Durian,fruit_tree,UPLB Gold,grafted,19,17,pots
+69,2024-05-26,Corn,cereal,supersweet,,27,22,kg
+70,2024-05-27,Mango,fruit_tree,Carabao,seedling,8,3,pots
+71,2024-05-28,Gelia Castillo,ornamental,,Millennium Series,14,14,pots
+72,2024-06-04,Jackfruit,fruit_tree,Baybay Sweet,grafted,7,7,pots
+73,2024-06-04,Saluyot,vegetable,red,,27,27,kg
+74,2024-06-06,Patani,legume,"Black Patani ""Dadiangas""",,43,43,kg
+75,2024-06-06,Durian,fruit_tree,UPLB Gold,grafted,10,5,pots
+76,2024-06-07,Corn,cereal,var 11,,41,36,kg
+77,2024-06-10,Durian,fruit_tree,Puyat,grafted,16,14,pots
+78,2024-06-11,Mango,fruit_tree,Carabao,grafted,7,5,pots
+79,2024-06-12,Mango,fruit_tree,Carabao,grafted,6,6,pots
+80,2024-06-15,Alugbati,vegetable,red,,9,7,kg
+81,2024-06-17,Ampalaya,vegetable,sta. rita,,36,36,kg
+82,2024-06-18,Ampalaya,vegetable,sta. rita,,32,32,kg
+83,2024-06-18,Corn,cereal,supersweet,,39,37,kg
+84,2024-06-20,Corn,cereal,var 11,,70,70,kg
+85,2024-06-22,Jackfruit,fruit_tree,Sinampelo,grafted,12,12,pots
+86,2024-06-22,Corn,cereal,supersweet,,63,58,kg
+87,2024-06-22,Belle de Jour,ornamental,,Other Hybrids,17,15,pots
+88,2024-06-25,C'est bon,ornamental,,Other Hybrids,7,7,pots
+89,2024-06-27,Mustard,vegetable,chinese,,38,38,kg
+90,2024-06-27,Mungbean,legume,Pag-asa 19,,16,14,kg
+91,2024-06-28,Jackfruit,fruit_tree,Sinampelo,grafted,6,6,pots
+92,2024-06-28,Obdulia Sison,ornamental,,Millennium Series,25,20,pots
+93,2024-06-30,Bush Sitao,legume,BS6,,44,44,kg
+94,2024-07-02,Mango,fruit_tree,Carabao,seedling,7,5,pots
+95,2024-07-02,Pole Sitao,legume,"PS1 ""Sandigan""",,22,22,kg
+96,2024-07-04,Gabriela,ornamental,,Centennial Series,20,20,pots
+97,2024-07-08,Diamond star,ornamental,,Stars Series,16,11,pots
+98,2024-07-09,Jackfruit,fruit_tree,Mabini,grafted,16,14,pots
+99,2024-07-09,Corn,cereal,var 11,,38,38,kg
+100,2024-07-09,Pole Sitao,legume,Generosa,,25,20,kg
+101,2024-07-13,Corn,cereal,supersweet,,55,50,kg
+102,2024-07-15,Corn,cereal,supersweet,,61,61,kg
+103,2024-07-15,E. de Guzman,ornamental,,Millennium Series,11,11,pots
+104,2024-07-16,Patola,vegetable,talisay,,16,16,kg
+105,2024-07-17,Pole Sitao,legume,Generosa,,16,11,kg
+106,2024-07-17,Corn,cereal,var 11,,59,59,kg
+107,2024-07-22,Jackfruit,fruit_tree,Mabini,grafted,7,7,pots
+108,2024-07-24,Obdulia Sison,ornamental,,Millennium Series,21,21,pots
+109,2024-07-24,Mungbean,legume,Pag-asa 7,,13,11,kg
+110,2024-07-26,Mango,fruit_tree,Carabao,grafted,12,12,pots
+111,2024-07-31,Jackfruit,fruit_tree,Baybay Sweet,grafted,10,5,pots
+112,2024-08-03,Laure Beaufils,ornamental,,Women Ambassadors,29,27,pots
+113,2024-08-03,Corn,cereal,lb lagkitan,,68,68,kg
+114,2024-08-05,Squash,vegetable,rizalina,,36,31,kg
+115,2024-08-05,Mungbean,legume,Pag-asa 7,,30,25,kg
+116,2024-08-05,Nova star,ornamental,,Stars Series,15,13,pots
+117,2024-08-06,C'est bon,ornamental,,Other Hybrids,19,19,pots
+118,2024-08-11,Nova star,ornamental,,Stars Series,7,7,pots
+119,2024-08-12,Mustard,vegetable,chinese,,28,26,kg
+120,2024-08-12,Mungbean,legume,Pag-asa 19,,17,17,kg
+121,2024-08-12,Jackfruit,fruit_tree,Sinampelo,grafted,6,6,pots
+122,2024-08-13,Jackfruit,fruit_tree,Mabini,grafted,6,6,pots
+123,2024-08-14,Corn,cereal,var 11,,39,34,kg
+124,2024-08-14,Mungbean,legume,Pag-asa 21,,37,32,kg
+125,2024-08-15,Gelia Castillo,ornamental,,Millennium Series,23,18,pots
+126,2024-08-16,Cucumber,vegetable,bituin,,9,9,kg
+127,2024-08-16,Cowpea,legume,IT82D-889 (Drougth Resistance),,10,10,kg
+128,2024-08-19,Imperialis,ornamental,,Mussaenda,29,29,pots
+129,2024-08-19,Corn,cereal,var 11,,46,46,kg
+130,2024-08-19,Jackfruit,fruit_tree,Sinampelo,grafted,15,15,pots
+131,2024-08-21,Corn,cereal,lb lagkitan,,67,65,kg
+132,2024-08-26,Gonzalez,ornamental,,Oblation Series,27,22,pots
+133,2024-08-26,Tomato,vegetable,rica,,14,14,kg
+134,2024-08-27,Cowpea,legume,IT82D-889,,10,10,kg
+135,2024-09-01,Jackfruit,fruit_tree,Baybay Sweet,grafted,10,10,pots
+136,2024-09-04,Alugbati,vegetable,green,,7,7,kg
+137,2024-09-07,Bush Sitao,legume,BS6,,39,39,kg
+138,2024-09-09,Obdulia Sison,ornamental,,Millennium Series,15,15,pots
+139,2024-09-13,Amaranth,vegetable,Amaranth 'Green',,38,38,kg
+140,2024-09-13,Mungbean,legume,Pag-asa 21,,39,39,kg
+141,2024-09-13,Durian,fruit_tree,UPLB Gold,grafted,4,2,pots
+142,2024-09-15,Jackfruit,fruit_tree,Sinampelo,grafted,12,12,pots
+143,2024-09-15,Corn,cereal,var 11,,36,31,kg
+144,2024-09-19,Mungbean,legume,Pag-asa 19,,26,24,kg
+145,2024-09-19,Jackfruit,fruit_tree,Sinampelo,grafted,7,7,pots
+146,2024-09-22,Bush Sitao,legume,BS7,,20,20,kg
+147,2024-09-22,Belle de Jour,ornamental,,Other Hybrids,19,19,pots
+148,2024-09-24,Doña Luz,ornamental,,Mussaenda,7,7,pots
+149,2024-09-25,Mungbean,legume,Pag-asa 7,,28,23,kg
+150,2024-09-25,E. de Guzman,ornamental,,Millennium Series,9,9,pots
+151,2024-09-26,Bush Sitao,legume,BS7,,10,5,kg
+152,2024-10-01,Mungbean,legume,Pag-asa 19,,23,23,kg
+153,2024-10-02,Nay Isa,ornamental,,Centennial Series,29,29,pots
+154,2024-10-02,Mungbean,legume,Pag-asa 21,,26,26,kg
+155,2024-10-05,E. de Guzman,ornamental,,Millennium Series,19,19,pots
+156,2024-10-05,Corn,cereal,var 11,,47,47,kg
+157,2024-10-05,Jackfruit,fruit_tree,Sinampelo,grafted,15,15,pots
+158,2024-10-08,Corn,cereal,var 11,,42,42,kg
+159,2024-10-10,Alugbati,vegetable,red,,39,39,kg
+160,2024-10-10,Wingedbean,legume,gloria,,24,24,kg
+161,2024-10-11,Mango,fruit_tree,Sweet Elena,grafted,19,19,pots
+162,2024-10-11,Ampalaya,vegetable,sta. rita,,29,29,kg
+163,2024-10-13,Mungbean,legume,Pag-asa 21,,27,25,kg
+164,2024-10-15,Queen Sirikit,ornamental,,Mussaenda,23,23,pots
+165,2024-10-15,Jackfruit,fruit_tree,Sinampelo,grafted,11,6,pots
+166,2024-10-16,Bush Sitao,legume,"BS2 ""sumilang""",,15,10,kg
+167,2024-10-17,Pole Sitao,legume,Generosa,,15,13,kg
+168,2024-10-17,Superstar,ornamental,,Stars Series,15,15,pots
+169,2024-10-17,Upo,vegetable,tambuli,,7,7,kg
+170,2024-10-20,Ampalaya,vegetable,sta. rita,,6,4,kg
+171,2024-10-22,Mustard,vegetable,chinese,,34,34,kg
+172,2024-10-22,Rambutan,fruit_tree,R5,grafted,4,4,pots
+173,2024-10-22,Corn,cereal,var 11,,27,27,kg
+174,2024-10-25,Mango,fruit_tree,Carabao,seedling,6,6,pots
+175,2024-10-26,Corn,cereal,lb lagkitan,,45,40,kg
+176,2024-10-28,Corn,cereal,supersweet,,52,52,kg
+177,2024-10-28,Rambutan,fruit_tree,RR,grafted,12,7,pots
+178,2024-10-31,Wingedbean,legume,gloria,,11,9,kg
+179,2024-11-06,Corn,cereal,var 11,,30,30,kg
+180,2024-11-07,Doña Luz,ornamental,,Mussaenda,16,16,pots
+181,2024-11-08,Cecilia Borromeo,ornamental,,Women in Service,7,7,pots
+182,2024-11-09,Mungbean,legume,Pag-asa 7,,20,20,kg
+183,2024-11-09,Corn,cereal,var 11,,56,54,kg
+184,2024-11-09,Cucumber,vegetable,bituin,,34,34,kg
+185,2024-11-10,Saluyot,vegetable,green,,30,28,kg
+186,2024-11-12,Sunshine Glow,ornamental,,Other Hybrids,12,12,pots
+187,2024-11-14,Corn,cereal,var 11,,52,52,kg
+188,2024-11-14,Jackfruit,fruit_tree,Sinampelo,grafted,19,19,pots
+189,2024-11-23,Patani,legume,"Black Patani ""Dadiangas""",,49,49,kg
+190,2024-11-29,Eggplant,vegetable,NSF,,19,14,kg
+191,2024-11-29,Corn,cereal,supersweet,,52,50,kg
+192,2024-11-30,Mango,fruit_tree,Carabao,grafted,3,0,pots
+193,2024-11-30,Corn,cereal,supersweet,,56,56,kg
+194,2024-12-04,Amaranth,vegetable,Amaranth 'Green',,9,9,kg
+195,2024-12-04,Mungbean,legume,Pag-asa 7,,19,19,kg
+196,2024-12-05,Alugbati,vegetable,green,,28,26,kg
+197,2024-12-06,Corn,cereal,lb lagkitan,,66,64,kg
+198,2024-12-11,Rambutan,fruit_tree,R5,grafted,6,4,pots
+199,2024-12-11,Cucumber,vegetable,bituin,,30,30,kg
+200,2024-12-12,Squash,vegetable,rizalina,,10,10,kg
+201,2024-12-12,Durian,fruit_tree,Puyat,grafted,16,16,pots
+202,2024-12-14,Okra,vegetable,smooth green,,29,29,kg
+203,2024-12-17,Mango,fruit_tree,Sweet Elena,grafted,7,7,pots
+204,2024-12-22,Bush Sitao,legume,BS9,,38,38,kg
+205,2024-12-22,Obdulia Sison,ornamental,,Millennium Series,26,26,pots
+206,2024-12-23,Cecilia Borromeo,ornamental,,Women in Service,8,8,pots
+207,2024-12-28,Corn,cereal,var 11,,66,66,kg
+208,2024-12-31,Mango,fruit_tree,Carabao,grafted,11,11,pots
+209,2024-12-31,Patani,legume,black eye,,34,34,kg

@@ -1,0 +1,347 @@
+sale_id,date,crop_name,category,variety,classification,ordered_qty,fulfilled_qty,unit
+1,2022-01-03,Hot Pepper,vegetable,tingala,,18,15,kg
+2,2022-01-03,Alugbati,vegetable,green,,25,25,kg
+3,2022-01-04,Gelia Castillo,ornamental,,Millennium Series,5,5,pots
+4,2022-01-05,Mungbean,legume,Pag-asa 7,,38,38,kg
+5,2022-01-07,Rambutan,fruit_tree,R5,grafted,3,2,pots
+6,2022-01-09,Upo,vegetable,tambuli,,12,12,kg
+7,2022-01-10,Diamond star,ornamental,,Stars Series,8,8,pots
+8,2022-01-11,Okra,vegetable,smooth green,,31,31,kg
+9,2022-01-14,Saluyot,vegetable,green,,28,25,kg
+10,2022-01-15,Corn,cereal,supersweet,,180,175,kg
+11,2022-01-17,Cucumber,vegetable,bituin,,22,20,kg
+12,2022-01-20,Bush Sitao,legume,BS7,,35,35,kg
+13,2022-01-22,Eggplant,vegetable,NSF,,19,19,kg
+14,2022-01-25,Hot Pepper,vegetable,tingala,,15,15,kg
+15,2022-01-28,Grafted Mango,fruit_tree,Carabao,grafted,4,3,pots
+16,2022-02-02,Kalabasa,vegetable,suprema,,24,22,kg
+17,2022-02-05,Mungbean,legume,Pag-asa 7,,41,41,kg
+18,2022-02-08,Ampalaya,vegetable,galaxy,,33,33,kg
+19,2022-02-11,Okra,vegetable,smooth green,,29,29,kg
+20,2022-02-15,Sunshine Glow,ornamental,,Other Hybrids,7,7,pots
+21,2022-02-19,Patani,legume,Black Patani,,45,45,kg
+22,2022-02-23,Alugbati,vegetable,green,,21,20,kg
+23,2022-02-26,Eggplant,vegetable,NSF,,30,30,kg
+24,2022-03-01,Corn,cereal,var 11,,165,155,kg
+25,2022-03-04,Upo,vegetable,tambuli,,23,23,kg
+26,2022-03-08,Saluyot,vegetable,green,,26,26,kg
+27,2022-03-12,Cucumber,vegetable,bituin,,25,25,kg
+28,2022-03-16,Jackfruit,fruit_tree,Sinampelo,grafted,6,4,pots
+29,2022-03-20,Hot Pepper,vegetable,tingala,,17,17,kg
+30,2022-03-25,Okra,vegetable,smooth green,,33,33,kg
+31,2022-03-29,Mungbean,legume,Pag-asa 7,,39,39,kg
+32,2022-04-03,Bush Sitao,legume,BS7,,37,37,kg
+33,2022-04-08,Gelia Castillo,ornamental,,Millennium Series,9,9,pots
+34,2022-04-12,Eggplant,vegetable,NSF,,28,28,kg
+35,2022-04-17,Diamond star,ornamental,,Stars Series,11,11,pots
+36,2022-04-22,Kalabasa,vegetable,suprema,,27,25,kg
+37,2022-04-27,Ampalaya,vegetable,galaxy,,31,31,kg
+38,2022-05-01,Corn,cereal,supersweet,,220,210,kg
+39,2022-05-02,Okra,vegetable,smooth green,,75,75,kg
+40,2022-05-02,Eggplant,vegetable,NSF,,68,65,kg
+41,2022-05-03,Hot Pepper,vegetable,tingala,,55,52,kg
+42,2022-05-03,Cucumber,vegetable,bituin,,60,60,kg
+43,2022-05-05,Mungbean,legume,Pag-asa 7,,85,85,kg
+44,2022-05-06,Upo,vegetable,tambuli,,58,55,kg
+45,2022-05-06,Bush Sitao,legume,BS7,,78,78,kg
+46,2022-05-08,Kalabasa,vegetable,suprema,,65,65,kg
+47,2022-05-09,Saluyot,vegetable,green,,62,60,kg
+48,2022-05-10,Ampalaya,vegetable,galaxy,,70,70,kg
+49,2022-05-11,Alugbati,vegetable,green,,55,55,kg
+50,2022-05-12,Patani,legume,Black Patani,,80,80,kg
+51,2022-06-03,Okra,vegetable,smooth green,,80,78,kg
+52,2022-06-05,Corn,cereal,var 11,,250,240,kg
+53,2022-06-06,Eggplant,vegetable,NSF,,72,72,kg
+54,2022-06-08,Hot Pepper,vegetable,tingala,,65,65,kg
+55,2022-06-10,Mungbean,legume,Pag-asa 7,,90,90,kg
+56,2022-06-12,Cucumber,vegetable,bituin,,70,68,kg
+57,2022-06-15,Bush Sitao,legume,BS7,,85,85,kg
+58,2022-06-18,Kalabasa,vegetable,suprema,,75,75,kg
+59,2022-06-22,Grafted Mango,fruit_tree,Carabao,grafted,15,12,pots
+60,2022-06-25,Upo,vegetable,tambuli,,65,65,kg
+61,2022-07-01,Okra,vegetable,smooth green,,78,75,kg
+62,2022-07-04,Saluyot,vegetable,green,,70,70,kg
+63,2022-07-08,Eggplant,vegetable,NSF,,65,65,kg
+64,2022-07-12,Ampalaya,vegetable,galaxy,,68,68,kg
+65,2022-07-16,Mungbean,legume,Pag-asa 7,,88,88,kg
+66,2022-07-20,Corn,cereal,supersweet,,210,205,kg
+67,2022-07-25,Rambutan,fruit_tree,R5,grafted,12,10,pots
+68,2022-08-01,Gelia Castillo,ornamental,,Millennium Series,10,10,pots
+69,2022-08-10,Okra,vegetable,smooth green,,35,35,kg
+70,2022-08-15,Diamond star,ornamental,,Stars Series,12,12,pots
+71,2022-08-20,Mungbean,legume,Pag-asa 7,,42,42,kg
+72,2022-08-25,Cucumber,vegetable,bituin,,28,28,kg
+73,2022-09-02,Eggplant,vegetable,NSF,,33,30,kg
+74,2022-09-10,Hot Pepper,vegetable,tingala,,20,20,kg
+75,2022-09-18,Bush Sitao,legume,BS7,,38,38,kg
+76,2022-09-25,Upo,vegetable,tambuli,,25,25,kg
+77,2022-10-05,Kalabasa,vegetable,suprema,,30,30,kg
+78,2022-10-12,Corn,cereal,var 11,,170,160,kg
+79,2022-10-18,Saluyot,vegetable,green,,28,28,kg
+80,2022-10-25,Okra,vegetable,smooth green,,40,40,kg
+81,2022-11-01,Mungbean,legume,Pag-asa 7,,60,60,kg
+82,2022-11-03,Hot Pepper,vegetable,tingala,,25,25,kg
+83,2022-11-05,Alugbati,vegetable,green,,35,35,kg
+84,2022-11-07,Eggplant,vegetable,NSF,,45,42,kg
+85,2022-11-09,Jackfruit,fruit_tree,Sinampelo,grafted,8,6,pots
+86,2022-11-12,Upo,vegetable,tambuli,,30,30,kg
+87,2022-11-15,Corn,cereal,supersweet,,190,185,kg
+88,2022-11-18,Okra,vegetable,smooth green,,55,55,kg
+89,2022-11-22,Cucumber,vegetable,bituin,,35,35,kg
+90,2022-11-26,Bush Sitao,legume,BS7,,50,50,kg
+91,2022-11-30,Saluyot,vegetable,green,,32,32,kg
+92,2022-12-05,Ampalaya,vegetable,galaxy,,40,40,kg
+93,2022-12-10,Kalabasa,vegetable,suprema,,38,38,kg
+94,2022-12-15,Mungbean,legume,Pag-asa 7,,55,55,kg
+95,2022-12-20,Sunshine Glow,ornamental,,Other Hybrids,15,15,pots
+96,2022-12-24,Hot Pepper,vegetable,tingala,,28,28,kg
+97,2022-12-28,Eggplant,vegetable,NSF,,42,40,kg
+98,2023-01-02,Okra,vegetable,smooth green,,20,20,kg
+99,2023-01-04,Gelia Castillo,ornamental,,Millennium Series,7,7,pots
+100,2023-01-06,Alugbati,vegetable,green,,28,28,kg
+101,2023-01-08,Mungbean,legume,Pag-asa 7,,42,42,kg
+102,2023-01-11,Rambutan,fruit_tree,R5,grafted,4,3,pots
+103,2023-01-13,Upo,vegetable,tambuli,,15,15,kg
+104,2023-01-15,Diamond star,ornamental,,Stars Series,10,10,pots
+105,2023-01-17,Okra,vegetable,smooth green,,35,35,kg
+106,2023-01-20,Saluyot,vegetable,green,,30,28,kg
+107,2023-01-21,Corn,cereal,supersweet,,175,170,kg
+108,2023-01-23,Cucumber,vegetable,bituin,,25,22,kg
+109,2023-01-26,Bush Sitao,legume,BS7,,38,38,kg
+110,2023-01-29,Eggplant,vegetable,NSF,,22,22,kg
+111,2023-02-01,Hot Pepper,vegetable,tingala,,18,18,kg
+112,2023-02-04,Grafted Mango,fruit_tree,Carabao,grafted,5,4,pots
+113,2023-02-07,Kalabasa,vegetable,suprema,,28,25,kg
+114,2023-02-10,Mungbean,legume,Pag-asa 7,,45,45,kg
+115,2023-02-14,Ampalaya,vegetable,galaxy,,35,35,kg
+116,2023-02-17,Okra,vegetable,smooth green,,32,32,kg
+117,2023-02-20,Sunshine Glow,ornamental,,Other Hybrids,9,9,pots
+118,2023-02-24,Patani,legume,Black Patani,,48,48,kg
+119,2023-02-28,Alugbati,vegetable,green,,24,22,kg
+120,2023-03-03,Eggplant,vegetable,NSF,,32,32,kg
+121,2023-03-06,Corn,cereal,var 11,,160,150,kg
+122,2023-03-09,Upo,vegetable,tambuli,,25,25,kg
+123,2023-03-13,Saluyot,vegetable,green,,28,28,kg
+124,2023-03-18,Cucumber,vegetable,bituin,,28,28,kg
+125,2023-03-22,Jackfruit,fruit_tree,Sinampelo,grafted,7,5,pots
+126,2023-03-26,Hot Pepper,vegetable,tingala,,20,20,kg
+127,2023-03-30,Okra,vegetable,smooth green,,35,35,kg
+128,2023-04-04,Mungbean,legume,Pag-asa 7,,42,42,kg
+129,2023-04-09,Bush Sitao,legume,BS7,,40,40,kg
+130,2023-04-13,Gelia Castillo,ornamental,,Millennium Series,11,11,pots
+131,2023-04-18,Eggplant,vegetable,NSF,,30,30,kg
+132,2023-04-23,Diamond star,ornamental,,Stars Series,13,13,pots
+133,2023-04-28,Kalabasa,vegetable,suprema,,30,28,kg
+134,2023-05-01,Ampalaya,vegetable,galaxy,,33,33,kg
+135,2023-05-02,Corn,cereal,supersweet,,235,225,kg
+136,2023-05-03,Okra,vegetable,smooth green,,80,80,kg
+137,2023-05-03,Eggplant,vegetable,NSF,,72,70,kg
+138,2023-05-04,Hot Pepper,vegetable,tingala,,60,58,kg
+139,2023-05-04,Cucumber,vegetable,bituin,,65,65,kg
+140,2023-05-06,Mungbean,legume,Pag-asa 7,,90,90,kg
+141,2023-05-07,Upo,vegetable,tambuli,,62,60,kg
+142,2023-05-07,Bush Sitao,legume,BS7,,82,82,kg
+143,2023-05-09,Kalabasa,vegetable,suprema,,70,70,kg
+144,2023-05-10,Saluyot,vegetable,green,,65,62,kg
+145,2023-05-11,Ampalaya,vegetable,galaxy,,75,75,kg
+146,2023-05-12,Alugbati,vegetable,green,,60,60,kg
+147,2023-05-13,Patani,legume,Black Patani,,85,85,kg
+148,2023-06-04,Okra,vegetable,smooth green,,85,82,kg
+149,2023-06-06,Corn,cereal,var 11,,265,255,kg
+150,2023-06-07,Eggplant,vegetable,NSF,,78,78,kg
+151,2023-06-09,Hot Pepper,vegetable,tingala,,70,70,kg
+152,2023-06-11,Mungbean,legume,Pag-asa 7,,95,95,kg
+153,2023-06-13,Cucumber,vegetable,bituin,,75,72,kg
+154,2023-06-16,Bush Sitao,legume,BS7,,90,90,kg
+155,2023-06-19,Kalabasa,vegetable,suprema,,80,80,kg
+156,2023-06-23,Grafted Mango,fruit_tree,Carabao,grafted,18,15,pots
+157,2023-06-26,Upo,vegetable,tambuli,,70,70,kg
+158,2023-07-02,Okra,vegetable,smooth green,,82,80,kg
+159,2023-07-05,Saluyot,vegetable,green,,75,75,kg
+160,2023-07-09,Eggplant,vegetable,NSF,,70,70,kg
+161,2023-07-13,Ampalaya,vegetable,galaxy,,72,72,kg
+162,2023-07-17,Mungbean,legume,Pag-asa 7,,92,92,kg
+163,2023-07-21,Corn,cereal,supersweet,,225,220,kg
+164,2023-07-26,Rambutan,fruit_tree,R5,grafted,15,12,pots
+165,2023-08-03,Gelia Castillo,ornamental,,Millennium Series,12,12,pots
+166,2023-08-12,Okra,vegetable,smooth green,,38,38,kg
+167,2023-08-17,Diamond star,ornamental,,Stars Series,14,14,pots
+168,2023-08-22,Mungbean,legume,Pag-asa 7,,45,45,kg
+169,2023-08-27,Cucumber,vegetable,bituin,,30,30,kg
+170,2023-09-04,Eggplant,vegetable,NSF,,35,32,kg
+171,2023-09-12,Hot Pepper,vegetable,tingala,,22,22,kg
+172,2023-09-20,Bush Sitao,legume,BS7,,40,40,kg
+173,2023-09-27,Upo,vegetable,tambuli,,28,28,kg
+174,2023-10-07,Kalabasa,vegetable,suprema,,32,32,kg
+175,2023-10-14,Corn,cereal,var 11,,185,175,kg
+176,2023-10-20,Saluyot,vegetable,green,,30,30,kg
+177,2023-10-27,Okra,vegetable,smooth green,,42,42,kg
+178,2023-11-02,Mungbean,legume,Pag-asa 7,,65,65,kg
+179,2023-11-04,Hot Pepper,vegetable,tingala,,28,28,kg
+180,2023-11-06,Alugbati,vegetable,green,,38,38,kg
+181,2023-11-08,Eggplant,vegetable,NSF,,48,45,kg
+182,2023-11-10,Jackfruit,fruit_tree,Sinampelo,grafted,10,8,pots
+183,2023-11-13,Upo,vegetable,tambuli,,32,32,kg
+184,2023-11-16,Corn,cereal,supersweet,,205,200,kg
+185,2023-11-19,Okra,vegetable,smooth green,,60,60,kg
+186,2023-11-23,Cucumber,vegetable,bituin,,38,38,kg
+187,2023-11-27,Bush Sitao,legume,BS7,,55,55,kg
+188,2023-12-01,Saluyot,vegetable,green,,35,35,kg
+189,2023-12-06,Ampalaya,vegetable,galaxy,,42,42,kg
+190,2023-12-11,Kalabasa,vegetable,suprema,,40,40,kg
+191,2023-12-16,Mungbean,legume,Pag-asa 7,,60,60,kg
+192,2023-12-21,Sunshine Glow,ornamental,,Other Hybrids,18,18,pots
+193,2023-12-25,Hot Pepper,vegetable,tingala,,30,30,kg
+194,2023-12-29,Eggplant,vegetable,NSF,,45,42,kg
+195,2024-01-03,Okra,vegetable,smooth green,,22,22,kg
+196,2024-01-05,Gelia Castillo,ornamental,,Millennium Series,8,8,pots
+197,2024-01-07,Alugbati,vegetable,green,,30,30,kg
+198,2024-01-09,Mungbean,legume,Pag-asa 7,,45,45,kg
+199,2024-01-12,Rambutan,fruit_tree,R5,grafted,5,4,pots
+200,2024-01-14,Upo,vegetable,tambuli,,18,18,kg
+201,2024-01-16,Diamond star,ornamental,,Stars Series,12,12,pots
+202,2024-01-18,Okra,vegetable,smooth green,,38,38,kg
+203,2024-01-21,Saluyot,vegetable,green,,32,30,kg
+204,2024-01-22,Corn,cereal,supersweet,,195,190,kg
+205,2024-01-24,Cucumber,vegetable,bituin,,28,25,kg
+206,2024-01-27,Bush Sitao,legume,BS7,,40,40,kg
+207,2024-01-30,Eggplant,vegetable,NSF,,25,25,kg
+208,2024-02-02,Hot Pepper,vegetable,tingala,,20,20,kg
+209,2024-02-05,Grafted Mango,fruit_tree,Carabao,grafted,6,5,pots
+210,2024-02-08,Kalabasa,vegetable,suprema,,30,28,kg
+211,2024-02-11,Mungbean,legume,Pag-asa 7,,48,48,kg
+212,2024-02-15,Ampalaya,vegetable,galaxy,,38,38,kg
+213,2024-02-18,Okra,vegetable,smooth green,,35,35,kg
+214,2024-02-21,Sunshine Glow,ornamental,,Other Hybrids,11,11,pots
+215,2024-02-25,Patani,legume,Black Patani,,50,50,kg
+216,2024-02-29,Alugbati,vegetable,green,,26,24,kg
+217,2024-03-04,Eggplant,vegetable,NSF,,35,35,kg
+218,2024-03-07,Corn,cereal,var 11,,180,170,kg
+219,2024-03-10,Upo,vegetable,tambuli,,28,28,kg
+220,2024-03-14,Saluyot,vegetable,green,,30,30,kg
+221,2024-03-19,Cucumber,vegetable,bituin,,30,30,kg
+222,2024-03-23,Jackfruit,fruit_tree,Sinampelo,grafted,8,6,pots
+223,2024-03-27,Hot Pepper,vegetable,tingala,,22,22,kg
+224,2024-03-31,Okra,vegetable,smooth green,,38,38,kg
+225,2024-04-05,Mungbean,legume,Pag-asa 7,,45,45,kg
+226,2024-04-10,Bush Sitao,legume,BS7,,42,42,kg
+227,2024-04-14,Gelia Castillo,ornamental,,Millennium Series,13,13,pots
+228,2024-04-19,Eggplant,vegetable,NSF,,32,32,kg
+229,2024-04-24,Diamond star,ornamental,,Stars Series,15,15,pots
+230,2024-04-29,Kalabasa,vegetable,suprema,,32,30,kg
+231,2024-05-01,Ampalaya,vegetable,galaxy,,35,35,kg
+232,2024-05-02,Corn,cereal,supersweet,,250,240,kg
+233,2024-05-03,Okra,vegetable,smooth green,,85,85,kg
+234,2024-05-03,Eggplant,vegetable,NSF,,75,72,kg
+235,2024-05-04,Hot Pepper,vegetable,tingala,,65,62,kg
+236,2024-05-04,Cucumber,vegetable,bituin,,70,70,kg
+237,2024-05-06,Mungbean,legume,Pag-asa 7,,95,95,kg
+238,2024-05-07,Upo,vegetable,tambuli,,65,62,kg
+239,2024-05-07,Bush Sitao,legume,BS7,,85,85,kg
+240,2024-05-09,Kalabasa,vegetable,suprema,,75,75,kg
+241,2024-05-10,Saluyot,vegetable,green,,70,68,kg
+242,2024-05-11,Ampalaya,vegetable,galaxy,,80,80,kg
+243,2024-05-12,Alugbati,vegetable,green,,65,65,kg
+244,2024-05-13,Patani,legume,Black Patani,,90,90,kg
+245,2024-06-05,Okra,vegetable,smooth green,,90,88,kg
+246,2024-06-07,Corn,cereal,var 11,,280,270,kg
+247,2024-06-08,Eggplant,vegetable,NSF,,82,82,kg
+248,2024-06-10,Hot Pepper,vegetable,tingala,,75,75,kg
+249,2024-06-12,Mungbean,legume,Pag-asa 7,,100,100,kg
+250,2024-06-14,Cucumber,vegetable,bituin,,80,78,kg
+251,2024-06-17,Bush Sitao,legume,BS7,,95,95,kg
+252,2024-06-20,Kalabasa,vegetable,suprema,,85,85,kg
+253,2024-06-24,Grafted Mango,fruit_tree,Carabao,grafted,20,18,pots
+254,2024-06-27,Upo,vegetable,tambuli,,75,75,kg
+255,2024-07-03,Okra,vegetable,smooth green,,85,82,kg
+256,2024-07-06,Saluyot,vegetable,green,,80,80,kg
+257,2024-07-10,Eggplant,vegetable,NSF,,75,75,kg
+258,2024-07-14,Ampalaya,vegetable,galaxy,,78,78,kg
+259,2024-07-18,Mungbean,legume,Pag-asa 7,,98,98,kg
+260,2024-07-22,Corn,cereal,supersweet,,240,235,kg
+261,2024-07-27,Rambutan,fruit_tree,R5,grafted,18,15,pots
+262,2024-08-04,Gelia Castillo,ornamental,,Millennium Series,14,14,pots
+263,2024-08-13,Okra,vegetable,smooth green,,40,40,kg
+264,2024-08-18,Diamond star,ornamental,,Stars Series,16,16,pots
+265,2024-08-23,Mungbean,legume,Pag-asa 7,,48,48,kg
+266,2024-08-28,Cucumber,vegetable,bituin,,32,32,kg
+267,2024-09-05,Eggplant,vegetable,NSF,,38,35,kg
+268,2024-09-13,Hot Pepper,vegetable,tingala,,25,25,kg
+269,2024-09-21,Bush Sitao,legume,BS7,,42,42,kg
+270,2024-09-28,Upo,vegetable,tambuli,,30,30,kg
+271,2025-01-04,Okra,vegetable,smooth green,,24,24,kg
+272,2025-01-06,Gelia Castillo,ornamental,,Millennium Series,9,9,pots
+273,2025-01-08,Alugbati,vegetable,green,,32,32,kg
+274,2025-01-10,Mungbean,legume,Pag-asa 7,,48,48,kg
+275,2025-01-13,Rambutan,fruit_tree,R5,grafted,6,5,pots
+276,2025-01-15,Upo,vegetable,tambuli,,20,20,kg
+277,2025-01-17,Diamond star,ornamental,,Stars Series,14,14,pots
+278,2025-01-19,Okra,vegetable,smooth green,,40,40,kg
+279,2025-01-22,Saluyot,vegetable,green,,35,32,kg
+280,2025-01-23,Corn,cereal,supersweet,,200,195,kg
+281,2025-01-25,Cucumber,vegetable,bituin,,30,28,kg
+282,2025-01-28,Bush Sitao,legume,BS7,,42,42,kg
+283,2025-01-31,Eggplant,vegetable,NSF,,28,28,kg
+284,2025-02-03,Hot Pepper,vegetable,tingala,,22,22,kg
+285,2025-02-06,Grafted Mango,fruit_tree,Carabao,grafted,7,6,pots
+286,2025-02-09,Kalabasa,vegetable,suprema,,32,30,kg
+287,2025-02-12,Mungbean,legume,Pag-asa 7,,50,50,kg
+288,2025-02-16,Ampalaya,vegetable,galaxy,,40,40,kg
+289,2025-02-19,Okra,vegetable,smooth green,,38,38,kg
+290,2025-02-22,Sunshine Glow,ornamental,,Other Hybrids,13,13,pots
+291,2025-02-26,Patani,legume,Black Patani,,52,52,kg
+292,2025-03-01,Alugbati,vegetable,green,,28,26,kg
+293,2025-03-05,Eggplant,vegetable,NSF,,38,38,kg
+294,2025-03-08,Corn,cereal,var 11,,195,185,kg
+295,2025-03-11,Upo,vegetable,tambuli,,30,30,kg
+296,2025-03-15,Saluyot,vegetable,green,,32,32,kg
+297,2025-03-20,Cucumber,vegetable,bituin,,32,32,kg
+298,2025-03-24,Jackfruit,fruit_tree,Sinampelo,grafted,9,7,pots
+299,2025-03-28,Hot Pepper,vegetable,tingala,,25,25,kg
+300,2025-04-01,Okra,vegetable,smooth green,,40,40,kg
+301,2025-04-06,Mungbean,legume,Pag-asa 7,,48,48,kg
+302,2025-04-11,Bush Sitao,legume,BS7,,45,45,kg
+303,2025-04-15,Gelia Castillo,ornamental,,Millennium Series,15,15,pots
+304,2025-04-20,Eggplant,vegetable,NSF,,35,35,kg
+305,2025-04-25,Diamond star,ornamental,,Stars Series,17,17,pots
+306,2025-04-30,Kalabasa,vegetable,suprema,,35,32,kg
+307,2025-05-01,Ampalaya,vegetable,galaxy,,38,38,kg
+308,2025-05-02,Corn,cereal,supersweet,,265,255,kg
+309,2025-05-03,Okra,vegetable,smooth green,,90,90,kg
+310,2025-05-03,Eggplant,vegetable,NSF,,80,78,kg
+311,2025-05-04,Hot Pepper,vegetable,tingala,,70,68,kg
+312,2025-05-04,Cucumber,vegetable,bituin,,75,75,kg
+313,2025-05-06,Mungbean,legume,Pag-asa 7,,100,100,kg
+314,2025-05-07,Upo,vegetable,tambuli,,70,68,kg
+315,2025-05-07,Bush Sitao,legume,BS7,,90,90,kg
+316,2025-05-09,Kalabasa,vegetable,suprema,,80,80,kg
+317,2025-05-10,Saluyot,vegetable,green,,75,72,kg
+318,2025-05-11,Ampalaya,vegetable,galaxy,,85,85,kg
+319,2025-05-12,Alugbati,vegetable,green,,70,70,kg
+320,2025-05-13,Patani,legume,Black Patani,,95,95,kg
+321,2025-06-06,Okra,vegetable,smooth green,,95,92,kg
+322,2025-06-08,Corn,cereal,var 11,,295,285,kg
+323,2025-06-09,Eggplant,vegetable,NSF,,85,85,kg
+324,2025-06-11,Hot Pepper,vegetable,tingala,,80,80,kg
+325,2025-06-13,Mungbean,legume,Pag-asa 7,,105,105,kg
+326,2025-06-15,Cucumber,vegetable,bituin,,85,82,kg
+327,2025-06-18,Bush Sitao,legume,BS7,,100,100,kg
+328,2025-06-21,Kalabasa,vegetable,suprema,,90,90,kg
+329,2025-06-25,Grafted Mango,fruit_tree,Carabao,grafted,22,20,pots
+330,2025-06-28,Upo,vegetable,tambuli,,80,80,kg
+331,2025-07-04,Okra,vegetable,smooth green,,90,88,kg
+332,2025-07-07,Saluyot,vegetable,green,,85,85,kg
+333,2025-07-11,Eggplant,vegetable,NSF,,80,80,kg
+334,2025-07-15,Ampalaya,vegetable,galaxy,,82,82,kg
+335,2025-07-19,Mungbean,legume,Pag-asa 7,,102,102,kg
+336,2025-07-23,Corn,cereal,supersweet,,255,250,kg
+337,2025-07-28,Rambutan,fruit_tree,R5,grafted,20,18,pots
+338,2025-08-05,Gelia Castillo,ornamental,,Millennium Series,16,16,pots
+339,2025-08-14,Okra,vegetable,smooth green,,42,42,kg
+340,2025-08-19,Diamond star,ornamental,,Stars Series,18,18,pots
+341,2025-08-24,Mungbean,legume,Pag-asa 7,,50,50,kg
+342,2025-08-29,Cucumber,vegetable,bituin,,35,35,kg
+343,2025-09-06,Eggplant,vegetable,NSF,,40,38,kg
+344,2025-09-14,Hot Pepper,vegetable,tingala,,28,28,kg
+345,2025-09-22,Bush Sitao,legume,BS7,,45,45,kg
+346,2025-09-28,Upo,vegetable,tambuli,,32,32,kg

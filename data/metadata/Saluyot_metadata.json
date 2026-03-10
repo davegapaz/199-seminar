@@ -1,0 +1,11 @@
+{
+    "METADATA_SPEC_VERSION": "SINGLE_TABLE_V1",
+    "columns": {
+        "ds": {
+            "sdtype": "datetime"
+        },
+        "y": {
+            "sdtype": "numerical"
+        }
+    }
+}
